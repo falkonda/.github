@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://github.com/falkonda/falkonda-ecad"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="board-and-case-on-dark.webp">
-    <img src="board-and-case-on-light.webp" alt="Your board, and the case it lives in: one board routed, built in 3D, and in its case">
+    <source media="(prefers-color-scheme: dark)" srcset="board-and-its-case-on-dark.webp">
+    <img src="board-and-its-case-on-light.webp" alt="The board. And the case around it: one board routed, built in 3D, and in its case">
   </picture></a>
 </p>
 
