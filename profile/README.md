@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/falkonda/falkonda/releases/download/v0.3.0/falkonda-0.3.0-linux.tar.xz"><img src="get-linux.svg" height="56" alt="Download for Linux, early test version"></a>
+  <a href="https://github.com/falkonda/falkonda/releases/latest/download/falkonda-linux.tar.xz"><img src="get-linux.svg" height="56" alt="Download for Linux, early test version"></a>
   <a href="https://github.com/falkonda/falkonda/releases/latest/download/Falkonda-Setup.exe"><img src="get-windows.svg" height="56" alt="Download for Windows, early test version"></a>
   <a href="https://github.com/falkonda/falkonda-ecad/blob/main/docs/README.md"><img src="read-guide.svg" height="56" alt="Read the guide: from an empty page to a board"></a>
 </p>
