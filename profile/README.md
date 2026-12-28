@@ -8,14 +8,18 @@
 <h2 align="center">You draw the schematic. Falkonda makes the board.</h2>
 
 <p align="center">
-  Circuit boards and 3D design that belong together, in fast, native programs written in Rust.<br>
-  Free and open source. No cloud, no setup, no language model needed.
+  Circuit boards and the 3D parts around them, in one fast, native program written in Rust.<br>
+  Free and open source. No cloud, no account, no language model needed.
 </p>
 
 <p align="center">
-  <a href="https://github.com/falkonda/falkonda-ecad/releases/latest/download/ecad-linux.tar.xz"><img src="button-linux.svg" height="44" alt="Download for Linux"></a>
-  <a href="https://github.com/falkonda/falkonda-ecad/releases/latest/download/Falkonda-Setup.exe"><img src="button-windows.svg" height="44" alt="Download for Windows"></a>
-  <a href="https://github.com/falkonda/falkonda-ecad/blob/main/docs/README.md"><img src="button-guide.svg" height="44" alt="Read the guide"></a>
+  <a href="https://github.com/falkonda/falkonda-ecad/releases/latest/download/ecad-linux.tar.xz"><img src="boards-linux.svg" height="56" alt="Download the circuit board program for Linux"></a>
+  <a href="https://github.com/falkonda/falkonda-ecad/releases/latest/download/Falkonda-Setup.exe"><img src="boards-windows.svg" height="56" alt="Download the circuit board program for Windows"></a>
+  <a href="https://github.com/falkonda/falkonda-ecad/blob/main/docs/README.md"><img src="read-guide.svg" height="56" alt="Read the guide: from an empty page to a board"></a>
+</p>
+
+<p align="center">
+  Today you download the circuit boards. <a href="https://github.com/falkonda/falkonda">Boards and cases in one window</a> come shortly.
 </p>
 
 <p align="center"><sub>
@@ -35,6 +39,24 @@
   Falkonda laid the tracks of 44 boards from KiCad's demos and tests again, in about 21 minutes.<br>
   "Before" is how people left them, and some were never finished.
   <a href="https://github.com/falkonda/falkonda-ecad/blob/main/docs/notes/autorouter-tests.md">How it was measured</a>
+</p>
+
+<br>
+
+<h2 align="center">The case grows around the board</h2>
+
+<p align="center">
+  <img src="case-around-board.webp" width="100%" alt="A white case, open: the lid floats above the lit circuit board, which floats above the lower half">
+</p>
+
+<p align="center">
+  <a href="https://github.com/falkonda/falkonda"><img src="case-in-window.webp" width="100%" alt="The same case in Falkonda's window, with switches for the opening of the plug, the holes over the lights and the button"></a>
+</p>
+
+<p align="center">
+  Open a board and press <b>Make a case</b>. Posts, openings, holes for the lights and buttons come from the board.<br>
+  Change one, and the other follows. Only our mark on the lid was added for the film.<br>
+  <b>Comes with the first test version, shortly.</b>
 </p>
 
 <br>
@@ -71,31 +93,16 @@ planets=[planet.rotate(Z,2.5*72*k+165).at(at(22.5,72*k)) for k in range(5)]
 <p align="center">
   These gears come from a <a href="https://github.com/falkonda/PartScript/blob/main/examples/gearbox.kern">script of 95 lines</a> in
   <a href="https://github.com/falkonda/PartScript"><b>PartScript</b></a>, our small language for exact 3D parts.<br>
-  You can write it, and so can your AI. Out come files for the printer, the workshop and other CAD programs.
-</p>
-
-<br>
-
-<h2 align="center">Next: the case grows around the board</h2>
-
-<p align="center">
-  <img src="case-around-board.webp" width="100%" alt="A white case, open: the lid floats above the lit circuit board, which floats above the lower half">
-</p>
-
-<p align="center">
-  Posts for the screws, an opening for the plug, holes for the lights, a button through the lid:<br>
-  Falkonda CAD worked it all out from the board. Only our mark on the lid was added.<br>
-  Change the board, and the case follows. <b>Coming.</b>
+  You can write it, and so can your AI. Out come files for printers, workshops, Blender and other CAD programs.
 </p>
 
 <br>
 
 | | | |
 | --- | --- | --- |
-| **[Falkonda ECAD](https://github.com/falkonda/falkonda-ecad)** | Circuit boards from the schematic to the factory, in a window or as a command. Opens and saves KiCad's files | [Download](https://github.com/falkonda/falkonda-ecad/releases/latest) |
+| **[Falkonda](https://github.com/falkonda/falkonda)** | Boards and 3D parts in one window: change one, and the other follows. The code is public, the first test version comes shortly | [Code](https://github.com/falkonda/falkonda) |
+| **[Falkonda ECAD](https://github.com/falkonda/falkonda-ecad)** | Only the circuit boards, in a window or as a command. Opens and saves KiCad's files | [Download](https://github.com/falkonda/falkonda-ecad/releases/latest) |
 | **[PartScript](https://github.com/falkonda/PartScript)** | Exact 3D parts from short scripts, for people and AIs | [Download](https://github.com/falkonda/PartScript/releases/latest) |
-| **Falkonda CAD** | 3D parts from sketch to print, and the case around your board | *Coming* |
-| **Falkonda** | Board and case in one window: change one, and the other follows | *Coming* |
 
 <p align="center">
   <a href="https://github.com/falkonda/falkonda-ecad/issues/new/choose"><b>Open one of your boards and tell us what is wrong</b></a> ·
@@ -103,4 +110,4 @@ planets=[planet.rotate(Z,2.5*72*k+165).at(at(22.5,72*k)) for k in range(5)]
   <a href="https://github.com/falkonda/falkonda-ecad/blob/main/CONTRIBUTING.md">Write code with us</a>
 </p>
 
-<p align="center"><sub>A clean check is not a tested board. Look through every design before you order it.</sub></p>
+<p align="center"><sub>A clean check is not a tested board. Look through every design before you order it, and measure a part that has to fit.</sub></p>
