@@ -13,14 +13,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/falkonda/falkonda-ecad/releases/latest/download/ecad-linux.tar.xz"><img src="boards-linux.svg" height="56" alt="Download the circuit board program for Linux"></a>
-  <a href="https://github.com/falkonda/falkonda-ecad/releases/latest/download/Falkonda-Setup.exe"><img src="boards-windows.svg" height="56" alt="Download the circuit board program for Windows"></a>
-  <a href="https://github.com/falkonda/falkonda-ecad/blob/main/docs/README.md"><img src="read-guide.svg" height="56" alt="Read the guide: from an empty page to a board"></a>
+  <a href="https://github.com/falkonda/falkonda/releases/latest/download/falkonda-linux.tar.xz"><img src="get-linux.svg" height="56" alt="Download for Linux, early test version"></a>
+  <a href="https://github.com/falkonda/falkonda/releases/latest/download/Falkonda-Setup.exe"><img src="get-windows.svg" height="56" alt="Download for Windows, early test version"></a>
+  <a href="https://github.com/falkonda/falkonda/blob/main/docs/guide/README.md"><img src="read-guide.svg" height="56" alt="Read the guide: from an empty page to a board"></a>
 </p>
 
-<p align="center">
-  Today you download the circuit boards. <a href="https://github.com/falkonda/falkonda">Boards and cases in one window</a> come shortly.
-</p>
+<p align="center"><sub>
+  Windows warns at the first start, because the file is not signed yet: click "More info", then "Run anyway".
+</sub></p>
 
 <p align="center"><sub>
   Falkonda placed the 35 parts of this board and laid its 70 connections by itself, in 22 seconds, without breaking a design rule.<br>
@@ -50,13 +50,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/falkonda/falkonda"><img src="case-in-window.webp" width="100%" alt="The same case in Falkonda's window, with switches for the opening of the plug, the holes over the lights and the button"></a>
+  <a href="https://github.com/falkonda/falkonda"><img src="case-in-falkonda.webp" width="100%" alt="The same case in Falkonda's window, with switches for the opening of the plug, the holes over the lights and the button"></a>
 </p>
 
 <p align="center">
   Open a board and press <b>Make a case</b>. Posts, openings, holes for the lights and buttons come from the board.<br>
-  Change one, and the other follows. Only our mark on the lid was added for the film.<br>
-  <b>Comes with the first test version, shortly.</b>
+  Change one, and the other follows with a click. Only our mark on the lid was added for the film.
 </p>
 
 <br>
@@ -100,14 +99,14 @@ planets=[planet.rotate(Z,2.5*72*k+165).at(at(22.5,72*k)) for k in range(5)]
 
 | | | |
 | --- | --- | --- |
-| **[Falkonda](https://github.com/falkonda/falkonda)** | Boards and 3D parts in one window: change one, and the other follows. The code is public, the first test version comes shortly | [Code](https://github.com/falkonda/falkonda) |
+| **[Falkonda](https://github.com/falkonda/falkonda)** | Boards and 3D parts in one window: change one, and the other follows. An early test version, so expect mistakes | [Download](https://github.com/falkonda/falkonda/releases/latest) |
 | **[Falkonda ECAD](https://github.com/falkonda/falkonda-ecad)** | Only the circuit boards, in a window or as a command. Opens and saves KiCad's files | [Download](https://github.com/falkonda/falkonda-ecad/releases/latest) |
 | **[PartScript](https://github.com/falkonda/PartScript)** | Exact 3D parts from short scripts, for people and AIs | [Download](https://github.com/falkonda/PartScript/releases/latest) |
 
 <p align="center">
-  <a href="https://github.com/falkonda/falkonda-ecad/issues/new/choose"><b>Open one of your boards and tell us what is wrong</b></a> ·
+  <a href="https://github.com/falkonda/falkonda/issues/new"><b>Try it with one of your boards and tell us what is wrong</b></a> ·
   <a href="https://github.com/orgs/falkonda/projects/1">Roadmap</a> ·
-  <a href="https://github.com/falkonda/falkonda-ecad/blob/main/CONTRIBUTING.md">Write code with us</a>
+  <a href="https://github.com/falkonda/falkonda/blob/main/CONTRIBUTING.md">Write code with us</a>
 </p>
 
 <p align="center"><sub>A clean check is not a tested board. Look through every design before you order it, and measure a part that has to fit.</sub></p>
