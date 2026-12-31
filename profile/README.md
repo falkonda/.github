@@ -105,7 +105,7 @@ planets=[planet.rotate(Z,2.5*72*k+165).at(at(22.5,72*k)) for k in range(5)]
 | **[Parts](https://github.com/falkonda/parts)** | Symbols, footprints and 3D files that everybody can add to. Falkonda finds them by itself | [Add a part](https://github.com/falkonda/parts#add-a-part) |
 
 <p align="center">
-  <a href="https://github.com/falkonda/falkonda/issues/new"><b>Try it with one of your boards and tell us what is wrong</b></a> ·
+  <a href="https://github.com/falkonda/falkonda/issues/new/choose"><b>Try it with one of your boards and tell us what is wrong</b></a> ·
   <a href="https://github.com/orgs/falkonda/projects/1">Roadmap</a> ·
   <a href="https://github.com/falkonda/falkonda/blob/main/CONTRIBUTING.md">Write code with us</a>
 </p>
