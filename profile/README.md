@@ -127,7 +127,7 @@ planets=[planet.rotate(Z,2.5*72*k+165).at(at(22.5,72*k)) for k in range(5)]
 | | | |
 | --- | --- | --- |
 | **[Falkonda](https://github.com/falkonda/falkonda)** | Boards and 3D parts in one window: change one, and the other follows. Opens KiCad, Altium, STEP, SolidWorks and Fusion 360 files. An early test version, so expect mistakes | [Download](https://github.com/falkonda/falkonda/releases/latest) |
-| **[Falkonda ECAD](https://github.com/falkonda/falkonda-ecad)** | Only the circuit boards, in a window or as a command. Opens and saves KiCad's files | [Download](https://github.com/falkonda/falkonda-ecad/releases/latest) |
+| **[Circuit boards](https://github.com/falkonda/falkonda-ecad)** | The code of the circuit boards in Falkonda, with all measured numbers | [Read](https://github.com/falkonda/falkonda-ecad#readme) |
 | **[PartScript](https://github.com/falkonda/PartScript)** | Exact 3D parts from short scripts, for people and AIs | [Download](https://github.com/falkonda/PartScript/releases/latest) |
 | **[Parts](https://github.com/falkonda/parts)** | Symbols, footprints and 3D files that everybody can add to. Falkonda finds them by itself | [Add a part](https://github.com/falkonda/parts#add-a-part) |
 
