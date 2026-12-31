@@ -46,13 +46,13 @@
 <h2 align="center">It lays the tracks</h2>
 
 <p align="center">
-  <a href="https://github.com/falkonda/falkonda-ecad/blob/main/docs/notes/autorouter-tests.md"><img src="tracks-in-numbers.webp" width="100%" alt="12,065 connections on 44 boards, laid again: 6 left open, 388 before. 4 rules broken, 1,666 before."></a>
+  <a href="https://github.com/falkonda/falkonda/blob/main/ecad/docs/notes/autorouter-tests.md"><img src="tracks-in-numbers.webp" width="100%" alt="12,065 connections on 44 boards, laid again: 6 left open, 388 before. 4 rules broken, 1,666 before."></a>
 </p>
 
 <p align="center">
   Falkonda laid the tracks of 44 boards from KiCad's demos and tests again, in about 21 minutes.<br>
   "Before" is how people left them, and some were never finished.
-  <a href="https://github.com/falkonda/falkonda-ecad/blob/main/docs/notes/autorouter-tests.md">How it was measured</a>
+  <a href="https://github.com/falkonda/falkonda/blob/main/ecad/docs/notes/autorouter-tests.md">How it was measured</a>
 </p>
 
 <br>
@@ -60,7 +60,7 @@
 <h2 align="center">It runs your board before you order it</h2>
 
 <p align="center">
-  <a href="https://github.com/falkonda/falkonda-ecad/blob/main/docs/guide/run.md"><img src="board-running.webp" width="100%" alt="A weather station running in Falkonda: its display shows the time and the weather, a blue lamp glows, and sliders set what the sensors feel"></a>
+  <a href="https://github.com/falkonda/falkonda/blob/main/ecad/docs/guide/run.md"><img src="board-running.webp" width="100%" alt="A weather station running in Falkonda: its display shows the time and the weather, a blue lamp glows, and sliders set what the sensors feel"></a>
 </p>
 
 <p align="center">
@@ -143,7 +143,7 @@ planets=[planet.rotate(Z,2.5*72*k+165).at(at(22.5,72*k)) for k in range(5)]
 | | | |
 | --- | --- | --- |
 | **[Falkonda](https://github.com/falkonda/falkonda)** | Boards and 3D parts in one window: change one, and the other follows. Opens KiCad, Altium, STEP, SolidWorks and Fusion 360 files. An early test version, so expect mistakes | [Download](https://github.com/falkonda/falkonda/releases/latest) |
-| **[Circuit boards](https://github.com/falkonda/falkonda-ecad)** | The code of the circuit boards in Falkonda, with all measured numbers | [Read](https://github.com/falkonda/falkonda-ecad#readme) |
+| **[Circuit boards](https://github.com/falkonda/falkonda/tree/main/ecad)** | The code of the circuit boards in Falkonda, with all measured numbers | [Read](https://github.com/falkonda/falkonda/tree/main/ecad#readme) |
 | **[PartScript](https://github.com/falkonda/PartScript)** | Exact 3D parts from short scripts, for people and AIs | [Download](https://github.com/falkonda/PartScript/releases/latest) |
 | **[Parts](https://github.com/falkonda/parts)** | Symbols, footprints and 3D files that everybody can add to. Falkonda finds them by itself | [Add a part](https://github.com/falkonda/parts#add-a-part) |
 
