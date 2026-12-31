@@ -37,7 +37,8 @@
 
 <p align="center">
   A board of CERN with 1,508 parts on 12 layers of copper, opened from its KiCad file.<br>
-  Falkonda also reads Altium, Eagle, OrCAD, Allegro, PADS and EasyEDA.
+  Falkonda also reads Altium, Eagle, OrCAD, Allegro, PADS and EasyEDA.<br>
+  Boards that bend and several boards in one product work too.
 </p>
 
 <br>
@@ -78,8 +79,23 @@
 <p align="center">
   Sketch it, put it together, let it move. Falkonda looks whether parts run into each other,<br>
   how much a part can carry and how hot it gets, and draws the sheet for the workshop.<br>
-  It opens STEP, SolidWorks and Fusion 360 files.
+  It opens STEP, SolidWorks, Fusion 360, DXF, SVG and STL files.
 </p>
+
+<br>
+
+<h2 align="center">Ready for the printer and the laser</h2>
+
+| | |
+| --- | --- |
+| ![An arm under load, coloured from blue to red. It says: does not hold](strength.webp) | ![The arm on the plate of a 3D printer, built up in layers, with time and cost beside it](printing.webp) |
+| **Does it hold?** Strength and heat, before it is made | **Print it.** The slicer is built in |
+| ![A sheet metal part laid flat, with its bends and sizes](sheet-metal.webp) | ![The arm in blue anodised aluminium, with other looks to choose from](picture.webp) |
+| **Bend it** from sheet metal, and save the flat shape for the laser | **Show it.** Realistic pictures and product videos |
+
+<p align="center"><sub>
+  Printing and sheet metal are new and were only tried in tests. Begin with something small, and watch the first print.
+</sub></p>
 
 <br>
 
