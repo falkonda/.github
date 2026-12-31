@@ -1,5 +1,8 @@
 <p align="center">
-  <a href="https://github.com/falkonda/falkonda"><img src="engine.webp" width="100%" alt="A radial engine with seven finned cylinders, two of them cut open so that their pistons show, orange covers and a copper exhaust ring, on a dark ground"></a>
+  <a href="https://github.com/falkonda/falkonda"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="engine-still.webp">
+    <img src="engine.webp" width="100%" alt="A radial engine with seven finned cylinders runs: its crank turns, and in two cylinders that are cut open the pistons go up and down">
+  </picture></a>
 </p>
 
 <h2 align="center">Circuit boards and 3D parts, in one program</h2>
@@ -20,8 +23,24 @@
 </sub></p>
 
 <p align="center"><sub>
-  85 parts, written in <a href="https://github.com/falkonda/PartScript/blob/main/examples/radial-engine.kern">one short script</a> for this page. Falkonda made the picture. Nobody has built the engine.
+  85 parts, written in <a href="https://github.com/falkonda/PartScript/blob/main/examples/radial-engine.kern">one short script</a> for this page. Falkonda made the film. Nobody has built the engine.
 </sub></p>
+
+<br>
+
+<h2 align="center">From a schematic to a board that runs</h2>
+
+<p align="center">
+  <a href="https://github.com/falkonda/falkonda/blob/main/docs/guide/README.md"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="schematic-to-board-still.webp">
+    <img src="schematic-to-board.webp" width="100%" alt="A film of Falkonda's window: the schematic of a weather station, its parts find their places, the board gets smaller, tracks appear, the board stands there in 3D, and then its display counts the seconds">
+  </picture></a>
+</p>
+
+<p align="center">
+  Falkonda places the parts, makes the board smaller, lays the tracks and switches it on.<br>
+  Or you do it by hand, as in KiCad. The waiting is cut out of this film.
+</p>
 
 <br>
 
@@ -60,7 +79,10 @@
 <h2 align="center">It runs your board before you order it</h2>
 
 <p align="center">
-  <a href="https://github.com/falkonda/falkonda/blob/main/ecad/docs/guide/run.md"><img src="board-running.webp" width="100%" alt="A weather station running in Falkonda: its display shows the time and the weather, a blue lamp glows, and sliders set what the sensors feel"></a>
+  <a href="https://github.com/falkonda/falkonda/blob/main/ecad/docs/guide/run.md"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="board-running-still.webp">
+    <img src="board-running.webp" width="100%" alt="A weather station running in Falkonda: the clock on its display counts, a blue lamp blinks, and sliders set what the sensors feel">
+  </picture></a>
 </p>
 
 <p align="center">
@@ -73,7 +95,10 @@
 <h2 align="center">Machines, not only parts</h2>
 
 <p align="center">
-  <a href="https://github.com/falkonda/falkonda"><img src="engine-in-falkonda.webp" width="100%" alt="The engine in Falkonda's window, with the list of its parts on the left. On the right it says: no part runs into another, everything is held"></a>
+  <a href="https://github.com/falkonda/falkonda"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="engine-in-falkonda-still.webp">
+    <img src="engine-in-falkonda.webp" width="100%" alt="The engine turning in Falkonda's window, with the list of its parts on the left and its mass and size on the right">
+  </picture></a>
 </p>
 
 <p align="center">
@@ -84,17 +109,31 @@
 
 <br>
 
+<p align="center">
+  <a href="https://github.com/falkonda/falkonda/blob/main/docs/guide/README.md"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="sketch-to-part-still.webp">
+    <img src="sketch-to-part.webp" width="100%" alt="A film of Falkonda's window: a slot and two circles are drawn, pulled up into a solid, and its edges get round">
+  </picture></a>
+</p>
+
+<p align="center">
+  Draw a shape, pull it up, round its edges. Change a number later, and the part follows.
+</p>
+
+<br>
+
 <h2 align="center">Ready for the printer and the laser</h2>
 
 | | |
 | --- | --- |
-| ![An arm under load, coloured from blue to red. It says: does not hold](strength.webp) | ![The arm on the plate of a 3D printer, built up in layers, with time and cost beside it](printing.webp) |
+| <picture><source media="(prefers-reduced-motion: reduce)" srcset="strength-still.webp"><img src="strength.webp" alt="A force pulls on an arm. It bends, and colours from blue to red show where the load is high"></picture> | <picture><source media="(prefers-reduced-motion: reduce)" srcset="printing-still.webp"><img src="printing.webp" alt="The arm grows on the plate of a 3D printer, layer by layer"></picture> |
 | **Does it hold?** Strength and heat, before it is made | **Print it.** The slicer is built in |
-| ![A sheet metal part laid flat, with its bends and sizes](sheet-metal.webp) | ![The arm in blue anodised aluminium, with other looks to choose from](picture.webp) |
+| <picture><source media="(prefers-reduced-motion: reduce)" srcset="sheet-metal-still.webp"><img src="sheet-metal.webp" alt="A tray of sheet metal folds flat and up again"></picture> | <picture><source media="(prefers-reduced-motion: reduce)" srcset="picture-still.webp"><img src="picture.webp" alt="The arm in blue anodised aluminium turns on a dark ground, as in a photo"></picture> |
 | **Bend it** from sheet metal, and save the flat shape for the laser | **Show it.** Realistic pictures and product videos |
 
 <p align="center"><sub>
-  Printing and sheet metal are new and were only tried in tests. Begin with something small, and watch the first print.
+  Printing and sheet metal are new and were only tried in tests. Begin with something small, and watch the first print.<br>
+  The arm bends 1,000 times less than the picture shows.
 </sub></p>
 
 <br>
@@ -102,7 +141,10 @@
 <h2 align="center">It turns a few lines into real parts</h2>
 
 <p align="center">
-  <a href="https://github.com/falkonda/PartScript"><img src="gearbox-turning.webp" width="100%" alt="A planetary gearbox turning: an orange gear in the middle drives five brass gears inside a black ring"></a>
+  <a href="https://github.com/falkonda/PartScript"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="gearbox-turning-still.webp">
+    <img src="gearbox-turning.webp" width="100%" alt="A planetary gearbox turning: an orange gear in the middle drives five brass gears inside a black ring">
+  </picture></a>
 </p>
 
 ```kern
