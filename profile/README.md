@@ -118,7 +118,7 @@
 
 <p align="center">
   Draw a shape, pull it up, round its edges. Change a number later, and the part follows.<br>
-  <a href="https://github.com/falkonda/falkonda/blob/main/docs/guide/README.md">The guide</a> shows every tool in a short film.
+  <a href="https://github.com/falkonda/falkonda/blob/main/docs/guide/README.md">The guide</a> shows the tools in short films.
 </p>
 
 <br>
