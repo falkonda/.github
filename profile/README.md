@@ -1,15 +1,12 @@
 <p align="center">
-  <a href="https://github.com/falkonda/falkonda-ecad"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="board-to-case-still.webp">
-    <img src="board-to-case.webp" width="100%" alt="A film: glowing tracks run across a black circuit board, its parts land on it, its lights come on, and a white case closes around it">
-  </picture></a>
+  <a href="https://github.com/falkonda/falkonda"><img src="engine.webp" width="100%" alt="A radial engine with seven finned cylinders, two of them cut open so that their pistons show, orange covers and a copper exhaust ring, on a dark ground"></a>
 </p>
 
-<h2 align="center">You draw the schematic. Falkonda makes the board.</h2>
+<h2 align="center">Circuit boards and 3D parts, in one program</h2>
 
 <p align="center">
-  Circuit boards and the 3D parts around them, in one fast, native program written in Rust.<br>
-  Free and open source. No cloud, no account, no language model needed.
+  Fast and native, written in Rust. Free and open source.<br>
+  No cloud, no account, no language model needed.
 </p>
 
 <p align="center">
@@ -23,9 +20,25 @@
 </sub></p>
 
 <p align="center"><sub>
-  Falkonda placed the 35 parts of this board and laid its 70 connections by itself, in 22 seconds, without breaking a design rule.<br>
-  The film is rendered from the board's own file. The board has never been built.
+  85 parts, written in <a href="https://github.com/falkonda/PartScript/blob/main/examples/radial-engine.kern">one short script</a> for this page. Falkonda made the picture. Nobody has built the engine.
 </sub></p>
+
+<br>
+
+<h2 align="center">Boards as big as yours</h2>
+
+<p align="center">
+  <img src="cern-board-3d.webp" width="100%" alt="CERN's VME-WREN board in Falkonda's 3D view: a green board full of chips, with long white connectors along its edge">
+</p>
+
+<p align="center">
+  <img src="cern-board-tracks.webp" width="100%" alt="The same board from above, close: hundreds of red and blue tracks run from a large chip to its memory">
+</p>
+
+<p align="center">
+  A board of CERN with 1,508 parts on 12 layers of copper, opened from its KiCad file.<br>
+  Falkonda also reads Altium, Eagle, OrCAD, Allegro, PADS and EasyEDA.
+</p>
 
 <br>
 
@@ -43,28 +56,7 @@
 
 <br>
 
-<h2 align="center">The case grows around the board</h2>
-
-<p align="center">
-  <img src="case-around-board.webp" width="100%" alt="A white case, open: the lid floats above the lit circuit board, which floats above the lower half">
-</p>
-
-<p align="center">
-  <a href="https://github.com/falkonda/falkonda"><img src="case-in-falkonda.webp" width="100%" alt="The same case in Falkonda's window, with switches for the opening of the plug, the holes over the lights and the button"></a>
-</p>
-
-<p align="center">
-  Open a board and press <b>Make a case</b>. Posts, openings, holes for the lights and buttons come from the board.<br>
-  Change one, and the other follows with a click. Only our mark on the lid was added for the film.
-</p>
-
-<br>
-
 <h2 align="center">It runs your board before you order it</h2>
-
-<p align="center">
-  <img src="switched-on.webp" width="100%" alt="Close to the switched on board: a green and a blue lamp light up the chips between glowing tracks">
-</p>
 
 <p align="center">
   <a href="https://github.com/falkonda/falkonda-ecad/blob/main/docs/guide/run.md"><img src="board-running.webp" width="100%" alt="A weather station running in Falkonda: its display shows the time and the weather, a blue lamp glows, and sliders set what the sensors feel"></a>
@@ -73,6 +65,20 @@
 <p align="center">
   The chip runs its real program, the display shows what the sensors measure, and the sliders are the weather.<br>
   Press its button. Pull its plug. See how warm it gets.
+</p>
+
+<br>
+
+<h2 align="center">Machines, not only parts</h2>
+
+<p align="center">
+  <a href="https://github.com/falkonda/falkonda"><img src="engine-in-falkonda.webp" width="100%" alt="The engine in Falkonda's window, with the list of its parts on the left. On the right it says: no part runs into another, everything is held"></a>
+</p>
+
+<p align="center">
+  Sketch it, put it together, let it move. Falkonda looks whether parts run into each other,<br>
+  how much a part can carry and how hot it gets, and draws the sheet for the workshop.<br>
+  It opens STEP, SolidWorks and Fusion 360 files.
 </p>
 
 <br>
@@ -97,6 +103,27 @@ planets=[planet.rotate(Z,2.5*72*k+165).at(at(22.5,72*k)) for k in range(5)]
 
 <br>
 
+<h2 align="center">One changes, the other follows</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="board-to-case-still.webp">
+    <img src="board-to-case.webp" width="100%" alt="A film: glowing tracks run across a black circuit board, its parts land on it, its lights come on, and a white case closes around it">
+  </picture>
+</p>
+
+<p align="center">
+  Open a board and press <b>Make a case</b>. Posts, openings, holes for the lights and buttons come from the board.<br>
+  Change one, and the other follows with a click.
+</p>
+
+<p align="center"><sub>
+  Falkonda placed the 35 parts of this board and laid its 70 connections by itself, in 22 seconds, without breaking a design rule.<br>
+  The film is rendered from the board's own file. The board has never been built. Only our mark on the lid was added.
+</sub></p>
+
+<br>
+
 | | | |
 | --- | --- | --- |
 | **[Falkonda](https://github.com/falkonda/falkonda)** | Boards and 3D parts in one window: change one, and the other follows. Opens KiCad, Altium, STEP, SolidWorks and Fusion 360 files. An early test version, so expect mistakes | [Download](https://github.com/falkonda/falkonda/releases/latest) |
@@ -111,3 +138,8 @@ planets=[planet.rotate(Z,2.5*72*k+165).at(at(22.5,72*k)) for k in range(5)]
 </p>
 
 <p align="center"><sub>A clean check is not a tested board. Look through every design before you order it, and measure a part that has to fit.</sub></p>
+
+<p align="center"><sub>
+  The large board is <a href="https://gitlab.com/kicad/code/kicad/-/tree/master/demos/vme-wren">VME-WREN</a> by CERN, from KiCad's demos, under
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, and so are its two pictures. CERN and KiCad have nothing to do with Falkonda.
+</sub></p>
