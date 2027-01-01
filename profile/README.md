@@ -56,7 +56,7 @@
 
 <p align="center">
   A board of CERN with 1,508 parts on 12 layers of copper, opened from its KiCad file.<br>
-  Falkonda also reads Altium, Eagle, OrCAD, Allegro, PADS and EasyEDA.<br>
+  Falkonda also reads Altium, Eagle, OrCAD, Allegro, PADS, EasyEDA, DipTrace and CADSTAR.<br>
   Boards that bend and several boards in one product work too.
 </p>
 
@@ -117,12 +117,40 @@
 </p>
 
 <p align="center">
-  Draw a shape, pull it up, round its edges. Change a number later, and the part follows.
+  Draw a shape, pull it up, round its edges. Change a number later, and the part follows.<br>
+  <a href="https://github.com/falkonda/falkonda/blob/main/docs/guide/README.md">The guide</a> shows the tools in short films.
 </p>
 
 <br>
 
-<h2 align="center">Ready for the printer and the laser</h2>
+<h2 align="center">The whole product runs before it exists</h2>
+
+<p align="center">
+  <a href="https://github.com/falkonda/falkonda/blob/main/cad/docs/guide/assemblies.md#simulate-the-whole-product"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="simulate-still.webp">
+    <img src="simulate.webp" width="100%" alt="A red and white barrier beside its circuit board in Falkonda. A click on Run, a click on the button of the board, and the arm swings up, waits and comes down again, while the speed and the current of the motor are drawn beside it">
+  </picture></a>
+</p>
+
+<p align="center">
+  The program on the board turns the motor, and the motor lifts the arm with its true weight.<br>
+  Parts push each other, fall and press the switches of the board. New in 0.8.0.
+</p>
+
+<br>
+
+<h2 align="center">Ready for the mill, the printer and the laser</h2>
+
+<p align="center">
+  <a href="https://github.com/falkonda/falkonda/blob/main/cad/docs/guide/milling.md"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="milling-still.webp">
+    <img src="milling.webp" width="100%" alt="An aluminium part is milled from both sides in Falkonda's simulation: the tool clears the block, layer by layer, until the part is left">
+  </picture></a>
+</p>
+
+<p align="center">
+  <b>Mill it.</b> Falkonda proposes tools and steps, writes the G-code, and shows what would go wrong. New in 0.8.0.
+</p>
 
 | | |
 | --- | --- |
@@ -132,7 +160,8 @@
 | **Bend it** from sheet metal, and save the flat shape for the laser | **Show it.** Realistic pictures and product videos |
 
 <p align="center"><sub>
-  Printing and sheet metal are new and were only tried in tests. Begin with something small, and watch the first print.<br>
+  Milling, printing and sheet metal were only tried in tests, and no real machine has run the G-code yet.<br>
+  Let the mill run it in the air first, with a hand on the stop. Begin with something small.<br>
   The arm bends 1,000 times less than the picture shows.
 </sub></p>
 
